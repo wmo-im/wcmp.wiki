@@ -1,1 +1,0 @@
-WIS metadata core profile and related guidance are discussed in this space. The team on WIS Metadata is going to update this pages with meeting agendas and reports and with issues regarding guidance to improve data discoverability in the GISCs and DCPCs.
