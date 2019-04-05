@@ -18,7 +18,7 @@ Participants:
 1. Way forward (Tasks, actions)
 1. AOB
 
-## ACtions:
+## Actions:
 
 ## Summary:
 
