@@ -4,18 +4,28 @@ Participants:
 
 ## 1. Agenda:
 1. Work Plan overview (priority actions)
+   1. Report, Decisions, Actions
+   1. Prioritisation of actions
 1. Working on highest priorities:
    1. WMCP Migration to github 
-      1. Schema, Code Tables import in github (csv, ttl (skos) for a provision in codes.wmo.int ?)
+      1. Schema, Code Tables import in github (csv, ttl (skos) for a provision in codes.wmo.int ?) and governance
       1. Review and creation of information regarding the schema ?
-      1. WMCP Wiki Migration ?
-      1. Guidance documentation migration ?
+      1. WMCP Wiki (including Specification) Migration ?
+      1. Guidance + documentation migration ?
    1. Definition of Metadata Quality KPIs
-      1. scope 
-      1. Initial sources for defining the KPIs (guidance documentation, NOAA Schematron, ...)
+      1. Drivers: WIS GUI, WIS2, Usability, Discovery, need to handle granularity, OSCAR to WIS, etc
+      1. Scope: identifying quality KPIs - how, priorities, etc 
+      1. Initial sources for defining the KPIs (WMCP 1.3, guidance documentation, WMO Wiki, NOAA Schematron, ...)
    1. WMCP Migration to ISO-19115-3
-      1. scope
-      
+      1. scope of activities needed:
+         *  Based on drivers: additional content that would be newly highlighted in a revision of the WMCP
+         *  Benefits of 19115-3
+         *  Mapping from 19115:2003 to 19115-3 (2016/8)
+         * Other dependencies ?
+      1. Development of document setting out background, drivers, issues
+      1. Assessment of GISCs capacity to handle full 19115:20113 records
+      1. Assessment of issues needed for GISCs to handle current and new 19115, and services metadata
+
 1. Way forward (Tasks, actions)
 1. AOB
 
