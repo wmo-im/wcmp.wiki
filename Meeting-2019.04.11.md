@@ -3,7 +3,7 @@
 Participants:
 
 ## Agenda:
-1. Work Plan overview (tasks, priorities)
+1. Work Plan overview (priority actions)
 1. Working on highest priorities:
    1. WMCP Migration to github 
       1. Schema, Code Tables import in github (csv, ttl (skos) for a provision in codes.wmo.int)
