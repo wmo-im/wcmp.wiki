@@ -11,6 +11,8 @@ Participants:
       1. Examples, tools
    1. Definition of Metadata Quality KPIs
    1. WMCP Migration to ISO-19115-3
+1. Way forward (Task split)
+1. AOB
 
 ## Summary:
 
