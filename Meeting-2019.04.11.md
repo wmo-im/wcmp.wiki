@@ -7,8 +7,9 @@ Participants:
 1. Working on highest priorities:
    1. WMCP Migration to github 
       1. Schema, Code Tables import in github (csv, ttl (skos) for a provision in codes.wmo.int ?)
-      1. Review and creation of information (Wiki, Code tables introduction)
-      1. Examples, tools
+      1. Review and creation of information regarding the schema ?
+      1. WMCP Wiki Migration ?
+      1. Guidance documentation migration ?
    1. Definition of Metadata Quality KPIs
       1. scope 
       1. Initial sources for defining the KPIs (guidance documentation, NOAA Schematron, ...)
