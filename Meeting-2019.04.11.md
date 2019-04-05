@@ -13,6 +13,7 @@ Participants:
       1. scope 
       1. Initial sources for defining the KPIs (guidance documentation, NOAA Schematron, ...)
    1. WMCP Migration to ISO-19115-3
+      1. scope
       
 1. Way forward (Tasks, actions)
 1. AOB
