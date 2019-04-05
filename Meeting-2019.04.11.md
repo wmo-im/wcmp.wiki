@@ -10,8 +10,11 @@ Participants:
       1. Review and creation of information (Wiki, Code tables introduction)
       1. Examples, tools
    1. Definition of Metadata Quality KPIs
+      1. scope 
+      1. Initial sources for defining the KPIs (guidance documentation, NOAA Schematron, ...)
    1. WMCP Migration to ISO-19115-3
-1. Way forward (Task split)
+      
+1. Way forward (Tasks, actions)
 1. AOB
 
 ## Summary:
