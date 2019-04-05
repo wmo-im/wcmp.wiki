@@ -1,10 +1,11 @@
-Teleconference 10:30 UTC.
+# Teleconference 10:30 UTC.
 
 Participants:
 
-Agenda:
+## Agenda:
 1. Work Plan presentation
-2. 
-3. z
+2. WMCP Migration to github
+3. Definition of KPIs
+4. WMCP Migration to ISO-19115-3
 
 Summary
