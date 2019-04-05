@@ -2,7 +2,7 @@
 
 Participants:
 
-## Agenda:
+## 1. Agenda:
 1. Work Plan overview (priority actions)
 1. Working on highest priorities:
    1. WMCP Migration to github 
@@ -18,8 +18,8 @@ Participants:
 1. Way forward (Tasks, actions)
 1. AOB
 
-## Actions:
+## 2. Actions:
 
-## Summary:
+## 3. Summary:
 
 
