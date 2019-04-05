@@ -9,7 +9,7 @@ Participants:
 1. Working on highest priorities:
    1. WMCP Migration to github 
       1. Schema, Code Tables import in github (csv, ttl (skos) for a provision in codes.wmo.int ?) and governance
-      1. Review and creation of information regarding the schema ?
+      1. Add documentation (wiki page) as necessary (for the XSD schema, ...) ?
       1. WMCP Wiki (including Specification) Migration ?
       1. Guidance + documentation migration ?
    1. Definition of Metadata Quality KPIs
