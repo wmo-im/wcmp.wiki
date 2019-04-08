@@ -4,8 +4,9 @@ Participants:
 
 ## 1. Agenda:
 1. Work Plan overview (priority actions)
-   1. Report, Decisions, Actions
-   1. Prioritisation of actions
+   1. Report, Decisions, Actions 
+   1. Prioritisation of actions ([Agreed actions and priority from IPET Meeting in Zagreb](https://github.com/wmo-im/wmcp/raw/master/Meetings/TT-MDGS-1/PriorityActions-from-TT-MDGS.docx))
+   1. Previous TT-MDG previous list of actions to be reviewed [(Previous list of actions)](https://github.com/wmo-im/wmcp/raw/master/Meetings/TT-MDGS-1/TT-DD_oldtaskList_v2019-0220rev.xlsx)
 1. Working on highest priorities:
    1. WMCP Migration to github 
       1. Schema, Code Tables import in github (csv, ttl (skos) for a provision in codes.wmo.int ?) and governance
