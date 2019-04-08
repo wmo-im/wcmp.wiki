@@ -24,7 +24,7 @@ Participants:
          * Other dependencies ?
       1. Development of document setting out background, drivers, issues
       1. Assessment of GISCs capacity to handle full 19115:20113 records
-      1. Assessment of issues needed for GISCs to handle current and new 19115, and services metadata
+      1. Assessment of issues/ needs, for GISCs to handle current and new 19115, and services metadata
 
 1. Way forward (Tasks, actions)
 1. AOB
