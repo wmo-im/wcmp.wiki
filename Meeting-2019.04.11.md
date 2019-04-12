@@ -30,8 +30,17 @@ Participants:
 1. Way forward (Tasks, actions)
 1. AOB
 
+***
+
 ## 2. Actions:
 
-## 3. Summary:
+* _**Hermann**_: leading/working on _1. WMCP Migration to github_ and contributing to _2. Definition of Metadata Quality KPIs_
+* _**Dijana**_: working on _2. Definition of Metadata Quality KPIs_
+* _**Frederic**_: working on _2. Definition of Metadata Quality KPIs_. Develop KPIs based on the guidance documentation
+* _**Manuel**_: working on _2. Definition of Metadata Quality KPIs_. Knowledge in Rubric 
+* _**Kate**_: leading _3. WMCP Migration to ISO-19115-3_ and contributing to _1. _and _2._
+* _**Hokase**_: working on _2. Definition of Metadata Quality KPIs_
+* _**Guillaume**_: working on _2. Definition of Metadata Quality KPIs_ and contributing to _1._
+* _**Jan**_: TBD
 
 
