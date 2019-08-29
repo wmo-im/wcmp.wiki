@@ -1,10 +1,33 @@
-# Agenda
+# 1. Agenda
 1. Update on WMO reform
 2. Review of actions from previous telecon
 3. Review of the use of github
 4. Workplan in view of next face to face meeting (13-15 November)
 
-1.      Migration of content to github   
+# 2. Salient Points
+
+The team is going to focus on the following tasks:
+
+- Update of the WMCP for a publication through a fast track process
+- Definition of KPIs 
+
+# 3. Actions 
+The following actions for the next meeting have been defined:
+
+- **[Herman] - Start creating the list of changes that can be added in the next fast track round (document to be ready by end of the year 2019)** 
+
+_Update the KPI part following the template.adoc:_
+- **[Anna] - B) & C)**
+- **[Kate] - D), E), G)**
+- **[Herman] -  F) Link for WMOEssential data**
+- **[Manuel] -  H) & K)**
+- **[Guillaume] - I) & J)**
+- **[Jan] - K)**
+
+A) has no book captain
+
+
+# Annex1) Migration of content to github   
 ( https://github.com/wmo-im/wmcp/issues/1 )
 
 ·         Objects management and Workflow
