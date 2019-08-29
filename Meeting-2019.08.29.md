@@ -11,6 +11,8 @@ The team is going to focus on the following tasks:
 - Update of the WMCP for a publication through a fast track process
 - Definition of KPIs 
 
+The following adoc quick reference guide can be used to edit document: [asiidoc Quick Reference Guide](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference/)
+
 # 3. Actions 
 The following actions for the next meeting have been defined:
 
