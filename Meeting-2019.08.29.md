@@ -5,6 +5,7 @@
 4. Workplan in view of next face to face meeting (13-15 November)
 
 # Teleconference details
+## Meeting start 11:00 UTC, duration 1 hour
 Meeting URL
 https://bluejeans.com/856276523?src=join_info
 
