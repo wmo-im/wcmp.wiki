@@ -5,104 +5,69 @@
 
 # 2. Salient Points
 
-The team is going to focus on the following tasks:
+The team reviewed the different existing KPI points:
 
-- Update of the WMCP for a publication through a fast track process
-- Definition of KPIs 
+_**A. Compliance to WMO Core Profile and its mandatory elements**_
 
-The following adoc quick reference guide can be used to edit document: [asiidoc Quick Reference Guide](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference/)
+The existing inputs needs to be reviewed and more work needs to be done to derive the KPIs from the rubrik checker.
+Frederic and Herman are going to tackle that task.
+
+_**B. Good quality title**_
+_**C.Good quality abstract**_
+
+These two elements have been provided by Anna and reflect well what can be done.
+As she suggested in order to improve the title and abstract quality a minimum and maximum length should be checked.
+
+The NOAA guidance should also published along side the KPI monitor.
+
+In addition the group decide to check on the possibility to define a set of dictionary of term that should be present for increase the overall quality scoring. Which dictionary should be used (WMO Code registry, Gemet Thesaurus, an adhoc dictionnary ?).
+
+_**D. Valid Station Identifier and M.**_
+
+To be checked by Kate
+
+**_E. Bulletin metadata availability_**
+
+The group discussed the time information that needs to be checked and present in the metadata records:
+A list of the necessary time informatin needs to be established and it needs to be checked if it is present in the WMCP standard and mandatory ?
+- Data publication frequency
+- .... TBD
+
+_**F. Link for WMOEssential data**_
+
+This part describe the presence off an online resource for WMO Essential data. It should be verified and always present.
+In addition the group indicated that it should always be present for all datasets and it should be a valid link.
+
+**_G. Bulletins have an ongoing temporal extent_**
+
+Touching on the time KPI, to be checked with Kate.
+
+_**H. Data Parameter Keyword**_
+
+The presence of the Data Parameter is recommended but not mandatory. Its presence should be verified and the guidance examples did not seem to be right. From which thesaurus should the parameter keyword list derived.
+
+Marta is going to continue the analysis for the next meeting.
+
+_**I. GraphicOverview for non bulletins metadata records**_
+
+This KPI is straight forward and complete. It should be added in the list of the monitor.
+
+_**J. Broken links**_
+
+Same Broken links should be continuously verified for all metadata records and contribute to the individual score.
+
+_**K. Data Policy Possible combination**_
+
+KPI needs to be created to evaluate the quality of the information regarding the DPolicies.
+Marta and Jan are going to work on establishing from the guidance a matrix of the possible combinations and what ISO XML elements should be filled depending on the chosen data policy. From that point it can be evaluated how to create KPIs.
 
 # 3. Actions 
 The following actions for the next meeting have been defined:
 
-- **[Herman] - Start creating the list of changes that can be added in the next fast track round (document to be ready by end of the year 2019)** 
-
-_Update the KPI part following the template.adoc:_
-- **[Anna] - B) & C)**
-- **[Kate] - D), E), G)**
-- **[Herman] -  F) Link for WMOEssential data**
-- **[Manuel] -  H) & K)**
-- **[Guillaume] - I) & J)**
-- **[Jan] - K)**
-
-A) has no book captain
-
-
-# Annex1) Migration of content to github   
-( https://github.com/wmo-im/wmcp/issues/1 )
-
-·         Objects management and Workflow
-
-Enrico has confirmed that informal discussions on things, and development, and draft release of new versions of things… should occur on github, and then the final "formal content" will be posted to wis.wmo.int
-
-The key issue being addressed, by this approach, is better version-control and tracking.  And therefore better governance of these objects.
-
-Hermann noted that AVXM/IWXXM seem to have a well-defined workflow that we could also consider adopting.
-
-Action: Hermann to contact Mark Hedley for details of that workflow  (described at the IPET-DD in Feb 2019).
-
-Action: This team, at next meeting, to review that workflow, and decide whether any changes/additions are needed.
-
+- **[Herman, Frederic] - Work on A. as described in Salient points.** 
+- **[Anna] - Enhance B & C and investigate how built dictionaries could be used to define a score.**
+- **[Kate] - Define KPIs for the station ID and derive KPIs about the time information as it is linked to metadata availability time and publication time**
+- **[Marta, Manuel] - Define the list of potential thesaurus and propose a thesaurus (or a solution for building a thesaurus) for the Data Parameter keyword**
+- **[Marta, Jan, Manuel] - Define a matrix of all the possible DPolicies combinations to then derived KPIs**
+- **[Guillaume] - Derive additional KPIs from the guidance.**
  
-
-·         Codelist management
-
-WMCP v1.3 is available from http://wis.wmo.int/2013/metadata/version_1-3-0/WMO_Core_Metadata_Profile_v1.3_Part_1.pdf and http://wis.wmo.int/2013/metadata/version_1-3-0/WMO_Core_Metadata_Profile_v1.3_Part_2.pdf 
-
-WMCP v1.3, Part 2 pg 15+ lists the original codelists and terms. 
-
-Since then, some changes have been made to those codelists  ((definitions modified, additional terms added). 
-
-The most recent, and therefore the authoritative version of the WMCP v1.3 codelist is currently only formally available as xml, from http://wis.wmo.int/2012/codelists/WMOCodeLists.xml *)
-(*earlier xml versions, for WMCP v1.3, are available from http://wis.wmo.int/2012/codelists/ )
-
- 
-
-In order to provide a current human-readable version of the most recent version of the codelists, Guillaume has experimented  with creating a csv file of one of the WMCP codelists.
-
-This approach is the same as ISO's approach for 19115-3, where they present both the xml and html.
-
-https://standards.iso.org/iso/19115/resources/Codelists/cat/codelists.html
-
-https://standards.iso.org/iso/19115/resources/Codelists/cat/codelists.xml
-
-Action: Manuel / Marta to do the same for the rest of the codelists.
-
- 
-
-2.      WMCP migration to ISO19115-3 
-( https://github.com/wmo-im/wmcp/issues/3  )
-
-Kate noted that she has been focussing on the Quality/KPI's, and will progress this before the next meeting.  Anna will also try to contribute to this activity.  ISO 19115-3 namespaces are summarised here: https://standards.iso.org/iso/19115/resources/namespaceSummary.html
-
- 
-
- 
-
-3.      Definition of metadata quality KPIs 
-( https://github.com/wmo-im/wmcp/issues/2  )
-
-The group discussed some of the quality KPIs.  It was noted again (as mentioned by Enrico at the previous meeting) that some WMCP quality aspirations cannot be checked through automated process.  
-Action : Guillaume to circulate summary.
-
- 
-
-# Teleconference details
-## Meeting start 11:00 UTC, duration 1 hour
-Meeting URL
-https://bluejeans.com/856276523?src=join_info
-
-Meeting ID
-856 276 523
-
-Want to dial in from a phone?
-
-Dial one of the following numbers:
-+1.408.740.7256 (US (San Jose))
-+1.888.240.2560 (US Toll Free)
-(see all numbers - https://www.bluejeans.com/premium-numbers)
-
-Enter the meeting ID and passcode followed by #
-
-Connecting from a room system?
-Dial: bjn.vc or 199.48.152.152 and enter your meeting ID & passcode
