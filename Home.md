@@ -7,6 +7,6 @@ WIS metadata core profile and related guidance are discussed in this space. The 
 * There will be an issue for each KPI and tracked in a Kanban board
 * Who is the audience for this project?? Everyone can view. Only team members can edit. 
 * Snapshots of master will be released to: 
-* * Schemas will go to: wis.wmo.int (NOT schemas.wmo.int)
-* * Codes will go to: codes.wmo.int
-* * KPIs and best practices will go to: community.wmo.int (migrating from www.wmo.int)
+*  Schemas will go to: wis.wmo.int (NOT schemas.wmo.int)
+ * Codes will go to: codes.wmo.int
+ * KPIs and best practices will go to: community.wmo.int (migrating from www.wmo.int)
