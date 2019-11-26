@@ -1,4 +1,4 @@
-**The following work plan was agreed by the team during the first TT-WIS-MD meeting **
+**The following work plan was agreed by the team during the first TT-WIS-MD meeting**
 1. Short Teleconference on status of work 12 December
 1. KPIs draft ready and  teleconference 23 January
 1. KPI First draft guidance document for EC-72 to be ready by beginning of February
