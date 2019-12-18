@@ -84,5 +84,7 @@ No progress
 * New KPI on citation information [#40] (https://github.com/wmo-im/wmcp/issues/40)
 Same as https://github.com/wmo-im/wmcp/issues/36
 
+## Additional Actions
 
+Guillaume will create an issue for the beginning of January to propose a first scoring model and have it reviewed internally to adopt a new model by end of January. 
 
