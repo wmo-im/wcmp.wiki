@@ -4,3 +4,4 @@
 * [2019.09.25 teleconference](https://github.com/wmo-im/wmcp/wiki/Meeting-2019.09.25)
 * 2019.11.13-15 Geneva
 * [2019.12.12 teleconference](https://github.com/wmo-im/wmcp/wiki/Meeting-2019.12.12)
+* [2020.01.23 teleconference](https://github.com/wmo-im/wmcp/wiki/Meeting-2020.01.23)
