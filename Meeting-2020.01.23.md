@@ -2,6 +2,8 @@
 ## Progress on KPIs
 * Proposal for a WMO Metadata quality KPI Scoring [#53] (https://github.com/wmo-im/wmcp/issues/53)
 Guillaume presented the new proposal. Comments in the issue.
+* Define KPI K Data Policy Possible combination [#27] (https://github.com/wmo-im/wmcp/issues/27)
+
 
 * Define the KPI A WMO Core Profile and its mandatory elements [#16] (https://github.com/wmo-im/wmcp/issues/16)
 
@@ -19,7 +21,7 @@ Guillaume presented the new proposal. Comments in the issue.
 
 * Define KPI J Broken links [#26] (https://github.com/wmo-im/wmcp/issues/26)
 
-* Define KPI K Data Policy Possible combination [#27] (https://github.com/wmo-im/wmcp/issues/27)
+
 
 * Define KPI L Distribution Info [#28] (https://github.com/wmo-im/wmcp/issues/28)
 
