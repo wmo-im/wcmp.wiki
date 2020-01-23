@@ -8,6 +8,7 @@ I have created a Doodle for the week of the 2nd of March. Please enter your avai
 ## Progress on KPIs
 
 * Proposal for a WMO Metadata quality KPI Scoring [#53] (https://github.com/wmo-im/wmcp/issues/53)
+
 Guillaume presented the new proposal. **The proposal is ready for review**. please comment on the issue.
 
 * Define KPI K Data Policy Possible combination [#27] (https://github.com/wmo-im/wmcp/issues/27)
@@ -54,24 +55,39 @@ No progress
 
 No progress.
 
+* Define KPI N Citation information to reference parties that have contributed to the creation of the dataset (presence of DOI) [#36] (https://github.com/wmo-im/wmcp/issues/36)
+* New KPI on Citation information [#40] (https://github.com/wmo-im/wmcp/issues/40)
+
+Anna presented the KPI. It is a recommended KPI (optional) that could show related citation guidance information when a citation is detected ?  Please review the issue and proposal for adoption.
+
 * Check if the schematron file wmcp13.sch is implementing the verification of the WMCP mandatory rules. [#32] 
 (https://github.com/wmo-im/wmcp/issues/32)
 
+To be closed if it cannot be use.
+
 * New KPI for Bulletin Improvements [#33] (https://github.com/wmo-im/wmcp/issues/33)
+
+No progress.
 
 * New KPI to check no URL in character string [#34] (https://github.com/wmo-im/wmcp/issues/34)
 
+No progress.
+
 * Generalize KPI H to create a codelist KPI [#35] (https://github.com/wmo-im/wmcp/issues/35)
 
-* Define KPI N Citation information to reference parties that have contributed to the creation of the dataset (presence of DOI) [#36] (https://github.com/wmo-im/wmcp/issues/36)
+This is done as part of H.
 
 * Organise KPIs based on the categories from NOAA rubric [#37] (https://github.com/wmo-im/wmcp/issues/37)
 
+No progress.
+
 * Review KPIs with new template proposed at the ftf-2019 meeting [#38] (https://github.com/wmo-im/wmcp/issues/38)
+
+Adopted.
 
 * Guidance document from KPIs [#39] (https://github.com/wmo-im/wmcp/issues/39)
 
-* New KPI on citation information [#40] (https://github.com/wmo-im/wmcp/issues/40)
+No Progress.
 
 ## Additional Actions
 
