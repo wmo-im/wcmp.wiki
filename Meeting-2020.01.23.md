@@ -2,7 +2,7 @@
 
 ## Next meeting 
 
-Here is the Doodle for the next meeting. I am not available the week of the 17th of Feb.
+Here is the Doodle for the next [Meeting TT-WISMD](https://doodle.com/poll/xfd9csik6zyvc9hk). I am not available the week of the 17th of Feb.
 I have created a Doodle for the week of the 2nd of March. Please enter your availabilities before the 31st of Jan 2020
 
 ## News
