@@ -5,11 +5,15 @@
 Here is the Doodle for the next meeting. I am not available the week of the 17th of Feb.
 I have created a Doodle for the week of the 2nd of March. Please enter your availabilities.
 
+## News
+
+Enrico reported that the next WMO Commission will be entirely dedicated to the WMO reform so the metadata KPIs work cannot be presented. The goal is to finalize the KPIs by April to have a first implementation in September.
+
 ## Progress on KPIs
 
 * Proposal for a WMO Metadata quality KPI Scoring [#53] (https://github.com/wmo-im/wmcp/issues/53)
 
-Guillaume presented the new proposal. **The proposal is ready for review**. please comment on the issue.
+Guillaume presented the new proposal. **The proposal is ready for review**. Please comment on the issue regarding the scoring strategy and also define a set of categories to be adopted for the next meeting
 
 * Define KPI K Data Policy Possible combination [#27] (https://github.com/wmo-im/wmcp/issues/27)
 
