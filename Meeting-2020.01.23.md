@@ -1,5 +1,8 @@
 # Agenda
 ## Progress on KPIs
+* Proposal for a WMO Metadata quality KPI Scoring [#53] (https://github.com/wmo-im/wmcp/issues/53)
+Guillaume presented the new proposal. Comments in the issue.
+
 * Define the KPI A WMO Core Profile and its mandatory elements [#16] (https://github.com/wmo-im/wmcp/issues/16)
 
 * Define the KPI B Good quality title [#18] (https://github.com/wmo-im/wmcp/issues/18)
