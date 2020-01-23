@@ -29,11 +29,11 @@ Anna presented the proposal. **The proposal is ready for review and pending some
 
 * Define the KPI C Good quality abstract [#19] (https://github.com/wmo-im/wmcp/issues/19)
 
-No progress.
+_No progress._
 
 * Define the KPI D Valid Station Identifier [#20] (https://github.com/wmo-im/wmcp/issues/20)
 
-No progress.
+_No progress._
 
 * Define the KPI E Temporal information [#21] (https://github.com/wmo-im/wmcp/issues/21)
 
@@ -53,11 +53,11 @@ No progress.
 
 * Define KPI L Distribution Info [#28] (https://github.com/wmo-im/wmcp/issues/28)
 
-No progress
+_No progress._
 
 * Define KPI M Presence of a station identifier [#29] (https://github.com/wmo-im/wmcp/issues/29)
 
-No progress.
+_No progress._
 
 * Define KPI N Citation information to reference parties that have contributed to the creation of the dataset (presence of DOI) [#36] (https://github.com/wmo-im/wmcp/issues/36)
 * New KPI on Citation information [#40] (https://github.com/wmo-im/wmcp/issues/40)
@@ -71,11 +71,11 @@ To be closed if it cannot be use.
 
 * New KPI for Bulletin Improvements [#33] (https://github.com/wmo-im/wmcp/issues/33)
 
-No progress.
+_No progress._
 
 * New KPI to check no URL in character string [#34] (https://github.com/wmo-im/wmcp/issues/34)
 
-No progress.
+_No progress._
 
 * Generalize KPI H to create a codelist KPI [#35] (https://github.com/wmo-im/wmcp/issues/35)
 
@@ -83,7 +83,7 @@ This is done as part of H.
 
 * Organise KPIs based on the categories from NOAA rubric [#37] (https://github.com/wmo-im/wmcp/issues/37)
 
-No progress.
+_No progress._
 
 * Review KPIs with new template proposed at the ftf-2019 meeting [#38] (https://github.com/wmo-im/wmcp/issues/38)
 
@@ -91,7 +91,7 @@ Adopted.
 
 * Guidance document from KPIs [#39] (https://github.com/wmo-im/wmcp/issues/39)
 
-No Progress.
+_No progress._
 
 ## Additional Actions
 
