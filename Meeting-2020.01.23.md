@@ -1,31 +1,58 @@
 # Agenda
+
+## Next meeting 
+
+Here is the Doodle for the next meeting. I am not available the week of the 17th of Feb.
+I have created a Doodle for the week of the 2nd of March. Please enter your availabilities.
+
 ## Progress on KPIs
+
 * Proposal for a WMO Metadata quality KPI Scoring [#53] (https://github.com/wmo-im/wmcp/issues/53)
-Guillaume presented the new proposal. Comments in the issue.
+Guillaume presented the new proposal. **The proposal is ready for review**. please comment on the issue.
+
 * Define KPI K Data Policy Possible combination [#27] (https://github.com/wmo-im/wmcp/issues/27)
 
+Marta presented the proposal. **The proposal is complete and ready for review**. To be adopted at the next Telco if no further comments.
 
 * Define the KPI A WMO Core Profile and its mandatory elements [#16] (https://github.com/wmo-im/wmcp/issues/16)
 
+To be defined.
+
 * Define the KPI B Good quality title [#18] (https://github.com/wmo-im/wmcp/issues/18)
+
+Anna presented the proposal. **The proposal is ready for review and pending some additional information regarding the detection of bulletin records **. To be adopted at the next Telco if no further comments.
 
 * Define the KPI C Good quality abstract [#19] (https://github.com/wmo-im/wmcp/issues/19)
 
+No progress.
+
 * Define the KPI D Valid Station Identifier [#20] (https://github.com/wmo-im/wmcp/issues/20)
+
+No progress.
 
 * Define the KPI E Temporal information [#21] (https://github.com/wmo-im/wmcp/issues/21)
 
+**The proposal is complete and ready for review**. To be adopted at the next Telco if no further comments.
+
 * Define KPI H Keywords [#24] (https://github.com/wmo-im/wmcp/issues/24)
+
+**The proposal is complete and ready for review**. To be adopted at the next Telco if no further comments.
 
 * Define KPI I GraphicOverview for non bulletins metadata records [#25] (https://github.com/wmo-im/wmcp/issues/25)
 
+**The proposal is complete and ready for review**. To be adopted at the next Telco if no further comments.
+
 * Define KPI J Broken links [#26] (https://github.com/wmo-im/wmcp/issues/26)
 
-
+**The proposal is complete and ready for review**. To be adopted at the next Telco if no further comments.
 
 * Define KPI L Distribution Info [#28] (https://github.com/wmo-im/wmcp/issues/28)
 
+No progress
+
 * Define KPI M Presence of a station identifier [#29] (https://github.com/wmo-im/wmcp/issues/29)
+
+No progress.
 
 * Check if the schematron file wmcp13.sch is implementing the verification of the WMCP mandatory rules. [#32] 
 (https://github.com/wmo-im/wmcp/issues/32)
