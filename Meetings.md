@@ -1,7 +1,14 @@
 # Meetings
-* [2019.04.11 teleconference](https://github.com/wmo-im/wmcp/wiki/Meeting-2019.04.11)
-* [2019.08.29 teleconference](https://github.com/wmo-im/wmcp/wiki/Meeting-2019.08.29)
-* [2019.09.25 teleconference](https://github.com/wmo-im/wmcp/wiki/Meeting-2019.09.25)
-* 2019.11.13-15 Geneva
-* [2019.12.12 teleconference](https://github.com/wmo-im/wmcp/wiki/Meeting-2019.12.12)
-* [2020.01.23 teleconference](https://github.com/wmo-im/wmcp/wiki/Meeting-2020.01.23)
+
+> Note: list order is date descending
+
+* [2020-11-04](Meeting-2020-11-04) (TT-WISMD kick-off)
+
+* [2020-01-23 teleconference](https://github.com/wmo-im/wmcp/wiki/Meeting-2020.01.23)
+* [2019-12-12 teleconference](https://github.com/wmo-im/wmcp/wiki/Meeting-2019.12.12)
+* 2019-11-13 - 2019-11-15 face-to-face (Geneva)
+* [2019-09-25 teleconference](https://github.com/wmo-im/wmcp/wiki/Meeting-2019.09.25)
+* [2019-08-29 teleconference](https://github.com/wmo-im/wmcp/wiki/Meeting-2019.08.29)
+* [2019-04-11 teleconference](https://github.com/wmo-im/wmcp/wiki/Meeting-2019.04.11)
+
+
