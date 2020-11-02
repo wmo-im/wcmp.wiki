@@ -6,6 +6,8 @@ TT-WISMD develops and maintains the following components in support of improved 
 
 ## Membership
 
+>all team: [@wmo-im/tt-wismd](https://github.com/orgs/wmo-im/teams/tt-wismd)
+
 |Name | Agency | GitHub handle |
 |---|---|---|
 |Mr Tom KRALIDIS (Lead)|MSC|[@tomkralidis](https://github.com/tomkralidis)
