@@ -3,3 +3,17 @@ TT-WISMD develops and maintains the following components in support of improved 
 * WIS Metadata standard and codelists
 * KPIs, scoring rubric and quality assessment tools
 * tools, best practices and guidelines for WIS metadata lifecycle management
+
+## Membership
+
+|Name | Agency | GitHub handle |
+|---|---|---|
+|Mr Tom KRALIDIS (Lead)|MSC|[@tomkralidis](https://github.com/tomkralidis)
+|Mr Guillaume AUBERT|EUMETSAT|[@gaubert](https://github.com/gaubert)
+|Mr Jan OSUSKY|HMEI|[@josusky](https://github.com/josusky)
+|Ms Hanane KAMIL|Météo Maroc|[@hananeKamil](https://github.com/hananeKamil)
+|Ms Julia SEILAND|DWD|[@jsieland](https://github.com/jsieland)
+|Ms Marta GUTIERREZ|ECMWF|[@martaguti](https://github.com/martaguti)
+|Mr Xinqiang HAN|CMA|[@Amienshxq](https://github.com/Amienshxq)
+|Ms Anna MILAN|WMO Secretariat|[@amilan17](https://github.com/orgs/wmo-im/people/amilan17)
+|Mr Enrico FUCILE|WMO Secretariat|[@efucile](https://github.com/orgs/wmo-im/people/efucile)
