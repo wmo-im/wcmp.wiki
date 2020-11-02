@@ -6,4 +6,6 @@
 - [TT-WISMD discusisons](https://github.com/orgs/wmo-im/teams/tt-wismd/discussions)
 ## Projects
 - https://github.com/wmo-im/wmcp/projects
+## GitHub
+- tag all of TT-WISMD in a GitHub issue: **@wmo-im/tt-wismd**
    
