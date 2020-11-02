@@ -1,3 +1,5 @@
-* **[Home](https://github.com/wmo-im/wmcp/wiki)**
-* **[Meetings](https://github.com/wmo-im/wmcp/wiki/Meetings)**
-* **[Work plan](https://github.com/wmo-im/wmcp/wiki/Work-plan)**
+* [Home](https://github.com/wmo-im/wmcp/wiki)
+* [Work plan](https://github.com/wmo-im/wmcp/wiki/Workplan)
+* [TT-WISMD Meetings](https://github.com/wmo-im/wmcp/wiki/Meetings)
+  * [2020-11-04](https://github.com/wmo-im/wmcp/wiki/Meeting-2020-11-04)
+
