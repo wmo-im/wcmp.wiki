@@ -1,6 +1,8 @@
 ## Official WMO documentation 
 - [Offical page on WMO](https://community.wmo.int/governance/commission-membership/commission-observation-infrastructures-and-information-systems-infcom/commission-infrastructure-national-representatives/infcom-management-group/standing-committee-information-management-and-technology-sc-imt/expert-7)
 - [Document management](https://wmoomm.sharepoint.com/sites/wmocpdb/eve_group/Forms/AllItems.aspx?id=%2Fsites%2Fwmocpdb%2Feve%5Fgroup%2FTask%20Team%20on%20WIS%20Metadata%20%28TT%2DWISMD%29%5Ff7e2accd%2D92ee%2Dea11%2Da817%2D000d3aafe55d%2FGroup%20Members&p=true&originalPath=aHR0cHM6Ly93bW9vbW0uc2hhcmVwb2ludC5jb20vOmY6L3Mvd21vY3BkYi9FdUx4OVdCOU5PbE5tbGN3S01odVIySUJlXzZSNTE3UHJmdnZpejNRajBRNzdnP3J0aW1lPWMzU3ZRbmRfMkVn)
+## Terms of Reference
+- https://github.com/wmo-im/wmcp/wiki/TermsOfReference
 ## Discussions
 - [ET-Metadata team wide discussions](https://github.com/orgs/wmo-im/teams/et-metadata/discussions)
 - [TT-WISMD discusisons](https://github.com/orgs/wmo-im/teams/tt-wismd/discussions)
