@@ -9,5 +9,6 @@
 ## Projects
 - https://github.com/wmo-im/wmcp/projects
 ## GitHub
-- tag all of TT-WISMD in a GitHub issue: **@wmo-im/tt-wismd**
-   
+- Teams
+  - tag all of [TT-WISMD](https://github.com/orgs/wmo-im/teams/tt-wismd) in a GitHub issue: **@wmo-im/tt-wismd**
+  - tag all of [ET-Metadata](https://github.com/orgs/wmo-im/teams/et-metadata) in a GitHub issue: **@wmo-im/et-metadata**
