@@ -12,7 +12,7 @@ TT-WISMD develops and maintains the following components in support of improved 
 |---|---|---|
 |Mr Tom KRALIDIS (Lead)|MSC|[@tomkralidis](https://github.com/tomkralidis)
 |Mr Guillaume AUBERT|EUMETSAT|[@gaubert](https://github.com/gaubert)
-|Mr Jan OSUSKY|HMEI|[@josusky](https://github.com/josusky)
+|Mr Ján OSUSKY|HMEI|[@josusky](https://github.com/josusky)
 |Ms Hanane KAMIL|Météo Maroc|[@hananeKamil](https://github.com/hananeKamil)
 |Ms Julia SEILAND|DWD|[@jsieland](https://github.com/jsieland)
 |Ms Marta GUTIERREZ|ECMWF|[@martaguti](https://github.com/martaguti)
