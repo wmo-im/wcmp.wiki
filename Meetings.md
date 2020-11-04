@@ -2,6 +2,7 @@
 
 > Note: list order is date descending
 
+* [2020-11-23](Meeting-2020-11-23)
 * [2020-11-04](Meeting-2020-11-04) (TT-WISMD kick-off)
 
 * [2020-01-23 teleconference](https://github.com/wmo-im/wmcp/wiki/Meeting-2020.01.23)
