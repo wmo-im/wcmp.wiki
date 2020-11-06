@@ -2,6 +2,7 @@
 * [Cheatsheet](https://github.com/wmo-im/wmcp/wiki/Cheatsheet)
 * [Terms of Reference](https://github.com/wmo-im/wmcp/wiki/TermsOfReference)
 * [Work plan](https://github.com/wmo-im/wmcp/wiki/Workplan)
+* [ReleaseManagement](ReleaseManagement)
 * [TT-WISMD Meetings](https://github.com/wmo-im/wmcp/wiki/Meetings)
   * [2020-11-23](https://github.com/wmo-im/wmcp/wiki/Meeting-2020-11-23)
   * [2020-11-04](https://github.com/wmo-im/wmcp/wiki/Meeting-2020-11-04)
