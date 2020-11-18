@@ -1,6 +1,6 @@
 * [Home](https://github.com/wmo-im/wmcp/wiki)
 * [Cheatsheet](https://github.com/wmo-im/wmcp/wiki/Cheatsheet)
-* [Terms of Reference](https://wmoomm.sharepoint.com/sites/wmocpdb/eve_group/Forms/AllItems.aspx?originalPath=aHR0cHM6Ly93bW9vbW0uc2hhcmVwb2ludC5jb20vOmY6L3Mvd21vY3BkYi9FdUx4OVdCOU5PbE5tbGN3S01odVIySUJlXzZSNTE3UHJmdnZpejNRajBRNzdnP3J0aW1lPV81UFF6RUNLMkVn&id=%2Fsites%2Fwmocpdb%2Feve%5Fgroup%2FTask%20Team%20on%20WIS%20Metadata%20%28TT%2DWISMD%29%5Ff7e2accd%2D92ee%2Dea11%2Da817%2D000d3aafe55d%2FGroup%20Members%2Fdocuments%2FTOR%20for%20TT%20on%20WIS%20Metadata%2Epdf&parent=%2Fsites%2Fwmocpdb%2Feve%5Fgroup%2FTask%20Team%20on%20WIS%20Metadata%20%28TT%2DWISMD%29%5Ff7e2accd%2D92ee%2Dea11%2Da817%2D000d3aafe55d%2FGroup%20Members%2Fdocuments)
+* [Terms of Reference](https://wmoomm.sharepoint.com/:b:/s/wmocpdb/EbCNjwreMklDmQjAmmaQlkcBlIPYG6PS0jvLsbfcSx02Fw?e=qCwS9Y)
 * [Work plan](https://github.com/wmo-im/wmcp/wiki/Workplan)
 * [Release Management](ReleaseManagement)
 * [TT-WISMD Meetings](https://github.com/wmo-im/wmcp/wiki/Meetings)
