@@ -4,6 +4,7 @@
 * [Work plan](https://github.com/wmo-im/wmcp/wiki/Workplan)
 * [Release Management](ReleaseManagement)
 * [TT-WISMD Meetings](https://github.com/wmo-im/wmcp/wiki/Meetings)
+  * [2020-12-07](https://github.com/wmo-im/wmcp/wiki/Meeting-2020-12-07)
   * [2020-11-23](https://github.com/wmo-im/wmcp/wiki/Meeting-2020-11-23)
   * [2020-11-04](https://github.com/wmo-im/wmcp/wiki/Meeting-2020-11-04)
 
