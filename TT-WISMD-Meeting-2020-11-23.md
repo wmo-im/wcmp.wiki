@@ -30,8 +30,8 @@ https://community.wmo.int/meetings/tt-wismd-23-nov-2020
 1. [Discussions](https://github.com/wmo-im/wcmp/wiki/Cheatsheet#discussions) (WMO adhoc Slack, GitHub discussions)
 1. Repository updates (renaming, codelists)
 1. KPI status/next steps
-  - checklist https://github.com/wmo-im/wmcp/issues/68
-  - discuss https://github.com/wmo-im/wmcp/pull/63#discussion_r522938347
+    1. checklist https://github.com/wmo-im/wmcp/issues/68
+    1. discuss https://github.com/wmo-im/wmcp/pull/63#discussion_r522938347
 1. Publish WIS codelists to https://codes.wmo.int: https://github.com/wmo-im/wmcp/issues/17
 
 ## Notes
@@ -45,11 +45,12 @@ https://community.wmo.int/meetings/tt-wismd-23-nov-2020
       - need something ready by 16 mid-December
     - option 3: infom INFCOM that we are writing guidance and will produce a document for use in the WIS Guide in 2022
   - implementation checklist
-    - 14 KPIs, varying level of completeness, need volunteers
+    - 14 KPIs, varying level of completeness
     - work is needed to harmonize all KPIs
     - need an introduction (overview, who the KPIs are for, how they are to be used/implemented, reference implementation [pywcmp]).  Added to https://github.com/wmo-im/wcmp/issues/69
     - WIS 2 may change KPIs, but we still need to improve catalog holdings
     - reference implementation ([pywcmp](https://github.com/wmo-im/pywcmp)): will need KPIs in a usable state to start development
+- Team identified volunteers to work on each KPI
 
 ## Decisions
 - ToR: good for now
