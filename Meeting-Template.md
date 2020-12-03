@@ -2,7 +2,7 @@
 
 [DayOfWeek Date Month Year Hour UTC](https://www.timeanddate.com/worldclock/meetingdetails.html)
 
-## Agenda (Draft)
+## Agenda (draft)
 
 1.  Start
 1.
@@ -32,7 +32,7 @@ MS Teams
 * guest1
 * guest 2
 
-## Minutes (DRAFT)
+## Minutes (draft)
 
 ## Decisions
 
