@@ -23,6 +23,8 @@ MS Teams
 *   [ ] Xiaoxia Chen (WMO)
 
 **Guests**
+* guest1
+* guest 2
 
 ## Agenda (Draft)
 
