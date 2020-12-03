@@ -1,6 +1,6 @@
 ## Date/Time
 
-[DayOfWeek Date Month Year Hour UTC\](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=12&day=07&hour=12&min=0&sec=0&p1=250&p2=87&p3=136&p4=33&)
+[DayOfWeek Date Month Year Hour UTC](https://www.timeanddate.com/worldclock/meetingdetails.html)
 
 ## Location
 
@@ -31,8 +31,6 @@ MS Teams
 1.  Start
 1.
 1.  COB
-    1.  set up next meeting
-    2.  review actions
 
 ## Minutes (DRAFT)
 
