@@ -3,6 +3,7 @@
 > Note: list order is date descending
 
 * [2021-01-08](Meeting-2021-01-08)
+* [2020-12-14](Meeting-2020-12-14)
 * [2020-12-07](Meeting-2020-12-07)
 * [2020-11-23](Meeting-2020-11-23)
 * [2020-11-04](Meeting-2020-11-04) (TT-WISMD kick-off)
