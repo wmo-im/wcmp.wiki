@@ -40,11 +40,11 @@ TBD/None for now
 
 ## Final steps
 - commit changes accordingly (`git commit -m 'update to release version x.y.z' && git push origin new-release-x.y.z`)
-- open a GitHub pull request for review/comment/merge by @wmo-im/tt-wismd
+- open a GitHub pull request for review/comment/merge by **@wmo-im/tt-wismd**
 - create a release tag (`git tag -a x.y.z -m 'tagging release x.y.z' && git push --tags`)
 - the release is now tagged at https://github.com/wmo-im/wmcp/archive/x.y.z.zip
 - Send outputs to WMO via email
-  - wcmp-kpi-x.y.z.pdf
+  - `wcmp-kpi-x.y.z.pdf`
 
 ## Branching
 
