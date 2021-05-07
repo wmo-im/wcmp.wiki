@@ -17,5 +17,11 @@ TT-WISMD develops and maintains the following components in support of improved 
 |Ms Julia SEILAND|DWD|[@jsieland](https://github.com/jsieland)
 |Ms Marta GUTIERREZ|ECMWF|[@martaguti](https://github.com/martaguti)
 |Mr Xinqiang HAN|CMA|[@Amienshxq](https://github.com/Amienshxq)
-|Ms Anna MILAN|WMO Secretariat|[@amilan17](https://github.com/orgs/wmo-im/people/amilan17)
-|Mr Enrico FUCILE|WMO Secretariat|[@efucile](https://github.com/orgs/wmo-im/people/efucile)
+
+## WMO Secretariat
+
+|Name |GitHub handle |
+|---|---|
+|Ms Anna MILAN|[@amilan17](https://github.com/orgs/wmo-im/people/amilan17)
+|Mr Enrico FUCILE|[@efucile](https://github.com/orgs/wmo-im/people/efucile)
+|Ms Xiaoxia Chen|[@chenxiaoxia2019](https://github.com/chenxiaoxia2019)
