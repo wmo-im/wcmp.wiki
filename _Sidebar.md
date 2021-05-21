@@ -4,6 +4,7 @@
 * [Work plan](https://github.com/wmo-im/wmcp/wiki/Workplan)
 * [Release Management](ReleaseManagement)
 * [TT-WISMD Meetings](https://github.com/wmo-im/wmcp/wiki/Meetings)
+  * [2021-06-04](https://github.com/wmo-im/wmcp/wiki/Meeting-2021-06-04)
   * [2021-05-21](https://github.com/wmo-im/wmcp/wiki/Meeting-2021-05-21)
   * [2021-05-07](https://github.com/wmo-im/wmcp/wiki/Meeting-2021-05-07)
   * [2021-04-09](https://github.com/wmo-im/wmcp/wiki/Meeting-2021-04-09)
