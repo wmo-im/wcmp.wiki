@@ -17,6 +17,8 @@ TT-WISMD develops and maintains the following components in support of improved 
 |Ms Julia SEILAND|DWD|[@jsieland](https://github.com/jsieland)
 |Ms Marta GUTIERREZ|ECMWF|[@martaguti](https://github.com/martaguti)
 |Mr Xinqiang HAN|CMA|[@Amienshxq](https://github.com/Amienshxq)
+|Mr Steve OLSON|NOAA|[@solson-nws](https://github.com/solson-nws)
+|Mr Ioannis MALLAS|ECMWF|[tbd](https://github.com/tbd)
 
 ## WMO Secretariat
 
