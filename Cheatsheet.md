@@ -7,6 +7,8 @@
 - [ET-Metadata team wide discussions on GitHub](https://github.com/orgs/wmo-im/teams/et-metadata/discussions)
 - [TT-WISMD discussions on GitHub](https://github.com/orgs/wmo-im/teams/tt-wismd/discussions)
 - [TT-WISMD chat on WMO adhoc Slack](https://wmo-cop.slack.com) (channel `#tt-wismd`)
+## Meetings
+- [Meetings history](Meetings)
 ## Projects
 - https://github.com/wmo-im/wmcp/projects
 ## Repositories
