@@ -10,7 +10,7 @@
 ## Meetings
 - [Meetings history](Meetings)
 ## Projects
-- https://github.com/wmo-im/wmcp/projects
+- https://github.com/wmo-im/wcmp/projects
 ## Repositories
 - https://github.com/wmo-im/wcmp (this repo)
   - WMO Core Metadata Profile standard, KPIs and rubric
@@ -21,4 +21,4 @@
 - Teams
   - tag all of [TT-WISMD](https://github.com/orgs/wmo-im/teams/tt-wismd) in a GitHub issue: **@wmo-im/tt-wismd**
   - tag all of [ET-Metadata](https://github.com/orgs/wmo-im/teams/et-metadata) in a GitHub issue: **@wmo-im/et-metadata**
-- [Team members and their GitHub handles](https://github.com/wmo-im/wmcp/wiki#membership)
+- [Team members and their GitHub handles](https://github.com/wmo-im/wcmp/wiki#membership)
