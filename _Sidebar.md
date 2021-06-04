@@ -3,7 +3,7 @@
 * [Terms of Reference](https://wmoomm.sharepoint.com/:b:/s/wmocpdb/EbCNjwreMklDmQjAmmaQlkcBlIPYG6PS0jvLsbfcSx02Fw?e=qCwS9Y)
 * [Work plan](https://github.com/wmo-im/wcmp/wiki/Workplan)
 * [Release Management](ReleaseManagement)
-* [WIS 1.0 Metadata Catalogue](WIS10MetadataCatalogue)
+* [WIS Metadata Catalogue](WISMetadataCatalogue)
 * [TT-WISMD Meetings](https://github.com/wmo-im/wcmp/wiki/Meetings)
   * [2021-06-22](https://github.com/wmo-im/wcmp/wiki/Meeting-2021-06-22)
   * [2021-06-04](https://github.com/wmo-im/wcmp/wiki/Meeting-2021-06-04)
