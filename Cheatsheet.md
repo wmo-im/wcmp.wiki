@@ -4,6 +4,7 @@
 ## Terms of Reference
 - [WMO documentation](https://wmoomm.sharepoint.com/:b:/s/wmocpdb/EbCNjwreMklDmQjAmmaQlkcBlIPYG6PS0jvLsbfcSx02Fw?e=qCwS9Y)
 ## Discussions
+- TT-WISMD mailing list (`tt-wismd at groups.wmo.int`)
 - [ET-Metadata team wide discussions on GitHub](https://github.com/orgs/wmo-im/teams/et-metadata/discussions)
 - [TT-WISMD discussions on GitHub](https://github.com/orgs/wmo-im/teams/tt-wismd/discussions)
 - [TT-WISMD chat on WMO adhoc Slack](https://wmo-cop.slack.com) (channel `#tt-wismd`)
